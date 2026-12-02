@@ -1,4 +1,6 @@
 /target
-gliley_zahav
+/gliley_zahav/*/source/
+/gliley_zahav/*/pages/
+/gliley_zahav/*/gliley_zahav_*.pdf
 resisey_layla
 renewed-resisey_layla/typst/pages/
